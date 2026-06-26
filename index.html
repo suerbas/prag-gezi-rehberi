@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇨🇿 Prag & Český Krumlov Gezi Rehberi</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar / Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <span class="flag">🇨🇿</span>
+                <h2>Çekya Gezisi</h2>
+                <p>28 Haziran - 3 Temmuz 2026</p>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-target="dashboard">
+                    <span class="icon">📊</span> Genel Bakış
+                </button>
+                <button class="nav-btn" data-target="timeline">
+                    <span class="icon">🕒</span> Program (Gün Gün)
+                </button>
+                <button class="nav-btn" data-target="dining">
+                    <span class="icon">🍔</span> Yeme - İçme
+                </button>
+                <button class="nav-btn" data-target="scams">
+                    <span class="icon">⚠️</span> Dikkat & Tuzaklar
+                </button>
+                <button class="nav-btn" data-target="gems">
+                    <span class="icon">💎</span> Gizli Hazineler
+                </button>
+                <button class="nav-btn" data-target="shopping">
+                    <span class="icon">🛍️</span> Alışveriş Rehberi
+                </button>
+                <button class="nav-btn" data-target="currency">
+                    <span class="icon">💰</span> Canlı Döviz Çevirici
+                </button>
+                <button class="nav-btn" data-target="checklist">
+                    <span class="icon">✅</span> Hazırlık & Paketleme
+                </button>
+                <button class="nav-btn" data-target="emergency">
+                    <span class="icon">🆘</span> Acil Durumlar
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Antigravity tarafından özenle hazırlandı ❤️</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Mobile Header -->
+            <header class="mobile-header">
+                <div class="mobile-header-title">
+                    <span class="flag">🇨🇿</span>
+                    <h1>Çekya Gezisi</h1>
+                </div>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </header>
+
+            <!-- DASHBOARD SECTION -->
+            <section id="dashboard" class="content-section active">
+                <div class="dashboard-hero">
+                    <div class="hero-text">
+                        <h1>Prag & Český Krumlov'a Hoş Geldiniz!</h1>
+                        <p>2 Kişilik Fiyat/Performans Zirvesi Gezi Rehberi ve Yol Arkadaşınız.</p>
+                    </div>
+                    <div class="countdown-card">
+                        <h3>Geziye Kalan Süre</h3>
+                        <div id="countdown">
+                            <span class="loading">Hesaplanıyor...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card summary-card">
+                        <h3>📍 Seyahat Özet Bilgileri</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-icon">✈️</span>
+                                <div>
+                                    <h4>İniş</h4>
+                                    <p>28 Haziran Pazar, 11:30 - Prag Havaalanı</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">🏨</span>
+                                <div>
+                                    <h4>Prag Konaklama</h4>
+                                    <p>Clarion Congress Hotel (4 Gece)</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">🚌</span>
+                                <div>
+                                    <h4>Krumlov'a Geçiş</h4>
+                                    <p>2 Temmuz Perşembe, 09:00 (RegioJet Otobüsü)</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">🏡</span>
+                                <div>
+                                    <h4>Krumlov Konaklama</h4>
+                                    <p>Penzion Landauer (1 Gece)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card summary-card">
+                        <h3>💡 Hızlı İpuçları</h3>
+                        <ul class="quick-tips-list">
+                            <li>💧 Prag ve Krumlov'da musluk suyu temiz ve içilebilir. Mataranızı yanınızda taşıyın, boşa para vermeyin!</li>
+                            <li>👟 Şehirlerin neredeyse tamamı arnavut kaldırımı. En rahat ayakkabınızı giyin.</li>
+                            <li>💳 Kart ödemelerinde POS cihazı sorarsa mutlaka <strong>CZK</strong> seçin, Euro seçmeyin.</li>
+                            <li>🚇 Toplu taşımaya binerken biletinizi sarı makinede <strong>damgalamayı</strong> unutmayın. Cezası çok ağırdır!</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card current-rates-preview">
+                    <h3>💵 Güncel Kur Bilgisi (Özet)</h3>
+                    <div class="rates-flex">
+                        <div class="rate-preview-box">
+                            <span class="lbl">1 EUR</span>
+                            <span class="val" id="previewEurCzk">... CZK</span>
+                        </div>
+                        <div class="rate-preview-box">
+                            <span class="lbl">1 TRY</span>
+                            <span class="val" id="previewTryCzk">... CZK</span>
+                        </div>
+                        <div class="rate-preview-box">
+                            <span class="lbl">1 CZK</span>
+                            <span class="val" id="previewCzkTry">... TRY</span>
+                        </div>
+                    </div>
+                    <p class="rate-update-time" id="rateUpdateTime">Yükleniyor...</p>
+                </div>
+            </section>
+
+            <!-- TIMELINE SECTION -->
+            <section id="timeline" class="content-section">
+                <div class="section-header">
+                    <h2>🕒 Gün Gün İnteraktif Program</h2>
+                    <p>Rotanızı günlere göre takip edin, zamanı ve bütçeyi en verimli şekilde yönetin.</p>
+                </div>
+
+                <div class="timeline-tabs">
+                    <button class="tab-btn active" data-day="day1">28 Haz Pazar</button>
+                    <button class="tab-btn" data-day="day2">29 Haz Pzt</button>
+                    <button class="tab-btn" data-day="day3">30 Haz Salı</button>
+                    <button class="tab-btn" data-day="day4">1 Tem Çar</button>
+                    <button class="tab-btn" data-day="day5">2 Tem Per</button>
+                    <button class="tab-btn" data-day="day6">3 Tem Cuma</button>
+                </div>
+
+                <div class="timeline-container">
+                    <!-- Day 1 -->
+                    <div class="day-content active" id="day1">
+                        <div class="day-summary">
+                            <h3>✈️ Varış & İlk Keşif (Eski Şehir Bölgesi)</h3>
+                            <p>Prag Havaalanı'na indikten sonra otele yerleşme ve şehrin kalbini keşfetme.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">11:30</div>
+                                <div class="timeline-body">
+                                    <h4>🛬 Prag Vaclav Havel Havaalanı'na İniş</h4>
+                                    <p>Pasaport kontrolü ve bagaj alımından sonra şehir merkezine hareket için hazırlık.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:00</div>
+                                <div class="timeline-body">
+                                    <h4>🚇 Havaalanı → Clarion Congress Hotel Transferi</h4>
+                                    <p><strong>Bütçe Seçeneği (Toplu Taşıma - 40 CZK):</strong> Terminal çıkışındaki duraktan <strong>Trolleybus 59</strong>'a binin. Son durak olan <strong>Nádraží Veleslavín</strong> istasyonunda inip <strong>Metro A (Yeşil)</strong> hattına aktarma yapın. <strong>Můstek</strong> istasyonunda <strong>Metro B (Sarı)</strong> hattına geçin ve <strong>Vysočanská</strong> istasyonunda inin. Otel metro istasyonunun hemen üzerindedir.</p>
+                                    <p><strong>Konfor Seçeneği (Bolt/Uber - ~500-700 CZK):</strong> Telefon uygulamasından çağırıp direkt otele geçebilirsiniz (bavullarla en rahatı).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Clarion+Congress+Hotel+Prague" target="_blank" class="map-link">📍 Otel Konumu (Clarion)</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">13:30</div>
+                                <div class="timeline-body">
+                                    <h4>🏨 Otele Yerleşme & Fénix AVM</h4>
+                                    <p>Otelin altında yer alan Fénix Alışveriş Merkezi'ndeki Billa süpermarketten su ve atıştırmalık alışverişi yapabilirsiniz. AVM'deki uygun fiyatlı yerlerde hızlıca öğle yemeği yenebilir.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">15:00</div>
+                                <div class="timeline-body">
+                                    <h4>🕰️ Eski Şehir Meydanı & Astronomik Saat</h4>
+                                    <p>Vysočanská istasyonundan Metro B'ye binip <strong>Náměstí Republiky</strong> veya <strong>Můstek</strong> durağında inin. Eski Şehir Meydanı'na yürüyün. Tarihi saatin saat başı animasyonunu izleyin. (Saat kulesine çıkış isteğe bağlıdır, bilet ~300 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Old+Town+Square+Prague" target="_blank" class="map-link">📍 Eski Şehir Meydanı Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">17:00</div>
+                                <div class="timeline-body">
+                                    <h4>🛍️ Havelská Market (Havelské Tržiště)</h4>
+                                    <p>Prag'ın en eski pazarı. Çeşitli meyveler, Çek çikolataları ve hediyelik eşyalar satılır. Magnet ve basit hediyelikleri buradaki tezgahlardan almak dükkanlara göre daha uygundur.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">19:00</div>
+                                <div class="timeline-body">
+                                    <h4>🍺 Akşam Yemeği: Lokal Dlouháaa veya Havelská Koruna</h4>
+                                    <p><strong>Lokal Dlouháaa:</strong> Kaliteli pilsner bira ve geleneksel Çek mezeleri için yerel halkın favorisi (Bira ~65 CZK, Gulaş ~240 CZK).</p>
+                                    <p><strong>Havelská Koruna:</strong> Bütçe dostu kantin. Tepsinizi alıp dilediğiniz geleneksel yemeği çok ucuza yiyebilirsiniz (Yemekler ~120-180 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Lokal+Dlouhaaa+Prague" target="_blank" class="map-link">📍 Lokal Dlouháaa Haritası</a>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Havelska+Koruna+Prague" target="_blank" class="map-link">📍 Havelská Koruna Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">21:00</div>
+                                <div class="timeline-body">
+                                    <h4>🌉 Karl Köprüsü Gece Yürüyüşü</h4>
+                                    <p>Akşam ışıklandırılmış Karl Köprüsü (Charles Bridge) boyunca yürüyün. Gündüz kalabalığına göre geceleri çok daha sakin ve romantiktir.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="day-content" id="day2">
+                        <div class="day-summary">
+                            <h3>🏰 Kale Bölgesi & Küçük Mahalle (Malá Strana)</h3>
+                            <p>Sabah erken saatlerde kalabalıktan kaçarak Karl Köprüsü'nden geçiş ve devasa kale kompleksinin keşfi.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">07:00</div>
+                                <div class="timeline-body">
+                                    <h4>🌅 Erken Kalkış & Karl Köprüsü (Sakin Anlar)</h4>
+                                    <p>Prag gezisinin en büyük sırrı köprüye sabah erken saatte gelmektir. Saat 07:30'da köprü bomboş olur, sadece siz ve heykeller kalırsınız. Harika fotoğraflar çekin!</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">08:30</div>
+                                <div class="timeline-body">
+                                    <h4>🏰 Prag Kalesi (Pražský Hrad) & St. Vitus Katedrali</h4>
+                                    <p>Köprüden geçtikten sonra dik merdivenlerden yukarı kaleye tırmanın. Kompleksin bahçelerini ücretsiz gezebilirsiniz. St. Vitus Katedrali, Golden Lane (Altın Yol) ve eski sarayı kapsayan <strong>Devre A Bileti</strong> alın (~450 CZK/kişi).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Prague+Castle" target="_blank" class="map-link">📍 Prag Kalesi Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:00</div>
+                                <div class="timeline-body">
+                                    <h4>🍽️ Öğle Yemeği: Malá Strana'da Yerel Öğle Menüsü (Denní Menu)</h4>
+                                    <p>Turistik caddelerden 1-2 blok içeri girin. Restoranların girişindeki tahtalarda yazan "Denní Menu" tabelalarını arayın. Fiyat/performans Çek yemeklerini burada yiyebilirsiniz (~150-200 CZK).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">14:00</div>
+                                <div class="timeline-body">
+                                    <h4>🏘️ Nový Svět (Yeni Dünya / Gizli Köy) 🏆</h4>
+                                    <p>Prag Kalesi'nin hemen arkasında yer alan, turistlerin neredeyse hiç bilmediği, 17. yüzyıldan kalma masalsı küçük renkli evlerin olduğu dar sokaklar. Prag'ın en huzurlu yeridir.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Novy+Svet+Prague" target="_blank" class="map-link">📍 Nový Svět Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">15:30</div>
+                                <div class="timeline-body">
+                                    <h4>🎨 John Lennon Duvarı & Kampa Adası</h4>
+                                    <p>Malá Strana'ya geri dönüp renkli John Lennon Duvarı'nı ziyaret edin. Hemen yanındaki Kampa Adası ve nehir kıyısındaki dev bebek heykellerini (David Černý eseri) görün.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">17:00</div>
+                                <div class="timeline-body">
+                                    <h4>🌸 Vrtba Bahçesi (Vrtbovská Zahrada)</h4>
+                                    <p>Prag'ın en güzel barok teraslı bahçesi. Giriş ücretlidir (~120 CZK) ancak kulelerinden Prag'ın kırmızı çatıları harika görünür. Alternatif ücretsiz seçenek: <strong>Fürstenberg Bahçesi</strong>.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Vrtba+Garden+Prague" target="_blank" class="map-link">📍 Vrtba Bahçesi Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">19:30</div>
+                                <div class="timeline-body">
+                                    <h4>🍺 Akşam Yemeği: U Glaubiců (Malá Strana)</h4>
+                                    <p>700 yıllık tarihi mahzende, Prag'ın en ucuz ve en iyi Pilsner Urquell birasını (~58 CZK) ve harika Çek şinitzelini/ördeğini yiyebileceğiniz fiyat/performans zirvesi mekan.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=U+Glaubicu+Prague" target="_blank" class="map-link">📍 U Glaubiců Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">21:00</div>
+                                <div class="timeline-body">
+                                    <h4>🌿 Letná Parkı'nda Gün Batımı & Bira Bahçesi</h4>
+                                    <p>Köprülerin üst üste dizildiği meşhur Prag fotoğrafının çekildiği tepeye çıkın. Letná Beer Garden'da yeşillikler içinde bira içip manzarayı izleyin.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 -->
+                    <div class="day-content" id="day3">
+                        <div class="day-summary">
+                            <h3>🏙️ Yeni Şehir, Sanat & Panoramik Tepeler</h3>
+                            <p>Wenceslas Meydanı'ndan başlayıp nehir kıyısı ve Petrin Tepesi ile devam eden harika bir rota.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">09:00</div>
+                                <div class="timeline-body">
+                                    <h4>🏛️ Wenceslas Meydanı & Ulusal Müze</h4>
+                                    <p>Prag'ın modern merkezi. Meydanın tepesindeki devasa Ulusal Müze binasını (Národní Muzeum) dışarıdan fotoğraflayın (Müze içi bilet: ~350 CZK).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">10:30</div>
+                                <div class="timeline-body">
+                                    <h4>🏢 Lucerna Pasajı & Asılı At Heykeli</h4>
+                                    <p>Wenceslas Meydanı'nın hemen yakınındaki tarihi pasajda David Černý'nin ters asılmış at heykeli bulunur. Mutlaka görün!</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">11:15</div>
+                                <div class="timeline-body">
+                                    <h4>💡 Franz Kafka Dönen Kafa Heykeli</h4>
+                                    <p>Charvátova sokağında bulunan, sürekli dönen ve aynalardan oluşan devasa Franz Kafka büstü. Saat başlarında hareket şovunu izleyin.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Franz+Kafka+Rotating+Head" target="_blank" class="map-link">📍 Kafka Heykeli Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:00</div>
+                                <div class="timeline-body">
+                                    <h4>🥩 Öğle Yemeği: Kantýna (F/P Zirvesi Et Deneyimi)</h4>
+                                    <p>Eski bir banka binasından dönüştürülmüş premium kasap-restoran. İçeri girdiğinizde size bir sipariş kağıdı verilir. Tezgahtan istediğiniz eti tarttırarak seçersiniz, pişirip getirirler. Ekmek arası dana eti (Pastrami) ve fırın patatesi çok popülerdir (~200-350 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Kantyna+Prague" target="_blank" class="map-link">📍 Kantýna Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">13:30</div>
+                                <div class="timeline-body">
+                                    <h4>💃 Dans Eden Ev (Dancing House)</h4>
+                                    <p>Nehir kenarındaki ünlü dekonstrüktivist bina. Fotoğraf molası için mükemmel. En üst katındaki kafeye çıkıp kahve içerek manzarayı izleyebilirsiniz.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">14:30</div>
+                                <div class="timeline-body">
+                                    <h4>🚠 Petřín Tepesi & Füniküler</h4>
+                                    <p>Újezd tramvay durağından fünikülere binip Petřín Tepesi'ne çıkın (Standart 24 saatlik toplu taşıma biletiniz varsa ücretsizdir, yoksa 60 CZK tek yön bilet alınmalıdır). Tepeye çıktıktan sonra Eyfel Kulesi minyatürü olan Petřín Kulesi'ne çıkıp Prag'ı kuş bakışı izleyin.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Petrin+Funicular" target="_blank" class="map-link">📍 Füniküler Başlangıç Noktası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">17:30</div>
+                                <div class="timeline-body">
+                                    <h4>🌿 Vinohrady Mahallesi Keşfi 🏆</h4>
+                                    <p>Turistlerden arındırılmış, yerel kafeler, geniş parklar (Riegrovy Sady) ve art nouveau binalarla süslü harika bir mahalle. Riegrovy Sady parkında gün batımını bira eşliğinde yerellerle birlikte izleyin.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">20:00</div>
+                                <div class="timeline-body">
+                                    <h4>🍺 Akşam Yemeği: Pivovarský Dům Benedict</h4>
+                                    <p>Çek bira kültürü ile yemeği birleştiren harika bir restoran. Kendi imalatları olan muzlu, vişneli veya ısırgan otlu biraları deneyebilirsiniz (~65 CZK). Yemek porsiyonları oldukça büyük ve doyurucudur (~200-280 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Pivovarsky+dum+Benedict" target="_blank" class="map-link">📍 Pivovarský Dům Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 4 -->
+                    <div class="day-content" id="day4">
+                        <div class="day-summary">
+                            <h3>💎 Sakin Kaleler, Gizli Bahçeler & Alışveriş</h3>
+                            <p>Prag'ın kalabalığından uzakta, yerel halkın dinlenme yeri olan Vyšehrad Kalesi ve hediye alışverişi günü.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">09:30</div>
+                                <div class="timeline-body">
+                                    <h4>🏰 Vyšehrad Kalesi (Sakin Kale) 🏆</h4>
+                                    <p>Prag'ın kurucu kalesi kabul edilir. Turistler burayı pek bilmez. Nehir kıyısındaki yüksek kayalıklardan manzarası nefistir. İçindeki mezarlıkta ünlü Çek besteci Smetana gibi isimler yatar.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Vysehrad+Prague" target="_blank" class="map-link">📍 Vyšehrad Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:00</div>
+                                <div class="timeline-body">
+                                    <h4>🍽️ Öğle Yemeği: Lidová Jídelna Těšnov (Kantin Efsanesi)</h4>
+                                    <p>Yerel çalışanların ve memurların öğle yemeği yediği inanılmaz ucuz ve aşırı lezzetli geleneksel kantin. Gulaş, Çek çorbaları ve köfteler bulunur. Yemekler 100-140 CZK arasındadır.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Lidova+jidelna+Tesnov" target="_blank" class="map-link">📍 Jídelna Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">13:30</div>
+                                <div class="timeline-body">
+                                    <h4>🗼 Vítkov Tepesi & Dev Süvari Heykeli 🏆</h4>
+                                    <p>Žižkov bölgesindeki bu tepe, Prag'ın en yüksek noktalarından biridir. Dünyanın en büyük bronz atlı heykeli buradadır. Turist kalabalığı sıfırdır, harika bir 360 derece şehir panoraması sunar.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">15:00</div>
+                                <div class="timeline-body">
+                                    <h4>🛍️ Alışveriş Zamanı: Billa Market, Manufaktura & Bohéma</h4>
+                                    <p><strong>Billa Süpermarket:</strong> Çikolatalar (Studentská), bisküviler ve Çek biraları için en ucuz yer. AVM içlerindeki marketlerden alın.</p>
+                                    <p><strong>Manufaktura:</strong> Geleneksel bira ve şarap bazlı kozmetik ürünleri (sabun, şampuan, el kremi) için çok kaliteli bir yerel zincir.</p>
+                                    <p><strong>Bohéma / Place Store:</strong> Orijinal Çek tasarımı defterler, tişörtler ve modern hediyelikler.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">17:00</div>
+                                <div class="timeline-body">
+                                    <h4>☕ Café Louvre (Tarih Kokan Kahve Molası)</h4>
+                                    <p>1902'den beri hizmet veren, Einstein ve Kafka'nın kahve içip sohbet ettiği tarihi salon. Fiyatları turistik rakiplerine göre oldukça uygundur. Viyana usulü kahve (Melange) ve elmalı turta (Strudel) deneyin (~150 CZK toplam).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Louvre+Prague" target="_blank" class="map-link">📍 Café Louvre Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">19:30</div>
+                                <div class="timeline-body">
+                                    <h4>🍽️ Son Prag Akşam Yemeği: U Parlamentu</h4>
+                                    <p>Eski Şehir'e yakın ama lokal fiyatları korumuş, porsiyonları devasa, ördek ve gulaşı mükemmel olan geleneksel Çek pub-restoranı (~200-280 CZK ana yemek).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=U+Parlamentu+Prague" target="_blank" class="map-link">📍 U Parlamentu Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 5 -->
+                    <div class="day-content" id="day5">
+                        <div class="day-summary">
+                            <h3>🏰 Masalsı Kasaba: Český Krumlov</h3>
+                            <p>Prag'dan otobüsle hareket, UNESCO korumasındaki ortaçağ kasabasına varış ve masalın başlangıcı.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">08:00</div>
+                                <div class="timeline-body">
+                                    <h4>🏨 Otelden Çıkış & Na Knížecí İstasyonuna Gidiş</h4>
+                                    <p>Clarion otelden çıkış yapıp Metro B ile <strong>Anděl</strong> istasyonuna gidin. Burası <strong>Na Knížecí</strong> otobüs peronlarının olduğu yerdir.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">09:00</div>
+                                <div class="timeline-body">
+                                    <h4>🚌 RegioJet Otobüsü ile Český Krumlov'a Hareket</h4>
+                                    <p>RegioJet'in sarı otobüsleri çok konforludur (içeride ücretsiz sıcak içecek ve internet mevcuttur). Biletinizi önceden aldığınız için doğrudan perona geçin. Yolculuk yaklaşık 2 saat 40 dakika sürer.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">11:40</div>
+                                <div class="timeline-body">
+                                    <h4>📍 Český Krumlov AN (Ana Otobüs Garı) Varış</h4>
+                                    <p>Garda indikten sonra <strong>Penzion Landauer</strong> otelinize yürüyün. Mesafe yaklaşık 500 metredir (5-10 dakika yürüme). Tarihi merkezin taşlı yollarına girmeden düz ayak ulaşabilirsiniz.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Penzion+Landauer+Cesky+Krumlov" target="_blank" class="map-link">📍 Penzion Landauer Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:30</div>
+                                <div class="timeline-body">
+                                    <h4>🍽️ Öğle Yemeği: Hospoda Na Louži</h4>
+                                    <p>Kasabanın en eski ve en popüler yerel birahanesi. Fiyatları merkeze göre çok uygundur. Tahta masalarda, lokal halkla iç içe Eggenberg birası ve şinitzel yiyebilirsiniz (~150-220 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Hospoda+Na+Louzi+Cesky+Krumlov" target="_blank" class="map-link">📍 Hospoda Na Louži Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">14:00</div>
+                                <div class="timeline-body">
+                                    <h4>🏰 Český Krumlov Kalesi & Kuleye Çıkış</h4>
+                                    <p>Çekya'nın en büyük ikinci kale kompleksi. Bahçeleri ücretsizdir. Masalsı kalenin kulesine (Castle Tower) çıkarak kasabanın Vltava Nehri ile çevrili kıvrımlarını fotoğraflayın (Kule giriş ücreti: ~150 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Cesky+Krumlov+Castle" target="_blank" class="map-link">📍 Krumlov Kalesi Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">16:00</div>
+                                <div class="timeline-body">
+                                    <h4>🌉 Cloak Bridge (Kemerli Köprü) & Kale Bahçesi</h4>
+                                    <p>Kaleyi eski şehre bağlayan devasa çok katlı taş köprü. Köprü üzerinden nehir manzarasını izleyin ve kalenin arkasındaki geniş Fransız/İngiliz tarzı bahçelerde yürüyün.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">17:30</div>
+                                <div class="timeline-body">
+                                    <h4>⛪ Eski Şehir & St. Vitus Kilisesi</h4>
+                                    <p>Náměstí Svornosti (Ana Meydan) çevresindeki gotik ve rönesans evlerini inceleyin. Şehrin siluetini belirleyen St. Vitus Kilisesi'ni gezin.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">19:30</div>
+                                <div class="timeline-body">
+                                    <h4>🔥 Akşam Yemeği: Krčma Šatlavské (Ortaçağ Taverna) 🏆</h4>
+                                    <p>Krumlov'un en ünlü restoranı. Eski bir zindandan dönüştürülmüş, ortasında devasa açık odun ateşi yanan bir taverna. Ateşte pişen karışık et tabağı (Mixed Grill) ve patates efsanedir. Fiyat/performans oranı çok iyidir ama <strong>HAFTALAR ÖNCESİNDEN REZERVASYON YAPMAK ZORUNDASINIZ</strong>. Yoksa kapıdan dönersiniz.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Krcma+v+Satlavske+ulici" target="_blank" class="map-link">📍 Krčma Šatlavské Konumu</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">21:30</div>
+                                <div class="timeline-body">
+                                    <h4>🌙 Gece Sessizliğinde Krumlov</h4>
+                                    <p>Günübirlik turistler Prag'a döndükten sonra sokaklar tamamen boşalır. Ortaçağ atmosferini sessizlikte yaşamak bu gezinin en büyüleyici anıdır.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 6 -->
+                    <div class="day-content" id="day6">
+                        <div class="day-summary">
+                            <h3>🏰 Son Gün, Manzaralar & Salzburg'a Hareket</h3>
+                            <p>Krumlov'da son sabah yürüyüşü, bütçe dostu piknik ve Avusturya'ya hareket hazırlığı.</p>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="time">08:30</div>
+                                <div class="timeline-body">
+                                    <h4>📸 Masná Sokağı & Sabah Fotoğrafları</h4>
+                                    <p>Sabah sakinliğinde kuleyi en güzel açıdan gören Masná sokağına gidin ve gezi albümünüzün en güzel karesini yakalayın.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">09:30</div>
+                                <div class="timeline-body">
+                                    <h4>🎨 Egon Schiele Art Centrum veya Nehir Yürüyüşü</h4>
+                                    <p>Avusturyalı ünlü ressam Egon Schiele'nin eserlerinin sergilendiği eski bira fabrikasından dönüştürülmüş sanat merkezini ziyaret edebilirsiniz veya nehir kıyısı boyunca yürüyüş yapıp rafting yapanları izleyebilirsiniz.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">10:30</div>
+                                <div class="timeline-body">
+                                    <h4>🧺 Koloniál u zámku (Bütçe Dostu Piknik Malzemesi)</h4>
+                                    <p>Yerel fırın ve bakkal. Buradan taze poğaça, sandviç malzemeleri ve içecek alıp kale bahçesinde nehre karşı çok ucuza piknik yapabilirsiniz.</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Kolonial+u+zamku+Cesky+Krumlov" target="_blank" class="map-link">📍 Koloniál u zámku Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">11:30</div>
+                                <div class="timeline-body">
+                                    <h4>☕ Son Kahve: Masná 130 House & Café</h4>
+                                    <p>Kasabanın en iyi nitelikli kahvecisi. Tarihi bir binada yer alır. Lezzetli bir espresso veya latte ile geziyi taçlandırın (~80-120 CZK).</p>
+                                    <div class="action-buttons">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Masna+130+Cesky+Krumlov" target="_blank" class="map-link">📍 Masná 130 Haritası</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">12:30</div>
+                                <div class="timeline-body">
+                                    <h4>🎒 Otelden Ayrılış & Terminale Yürüyüş</h4>
+                                    <p>Penzion Landauer'den bavullarınızı alıp FlixBus otobüsünüzün kalkacağı terminale doğru yürüyün.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="time">13:35</div>
+                                <div class="timeline-body">
+                                    <h4>🚌 FlixBus ile Salzburg'a Hareket</h4>
+                                    <p>Otobüs peronunda FlixBus kodunuzla hazır bekleyin. Salzburg yolculuğu başlıyor! (Avusturya programı daha sonra eklenecektir).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DINING SECTION -->
+            <section id="dining" class="content-section">
+                <div class="section-header">
+                    <h2>🍔 Fiyat / Performans Yemek Rehberi</h2>
+                    <p>Türk ve yabancı gezginlerin ortak önerisi olan, 2026 yılı güncel fiyatlarıyla bütçe dostu, lezzetli adresler.</p>
+                </div>
+
+                <div class="dining-container">
+                    <div class="dining-city-block">
+                        <h3>📍 Prag'ın F/P Lezzet Noktaları</h3>
+                        <div class="dining-grid">
+                            <div class="card dining-card">
+                                <span class="badge budget">KANTİN / AŞIRI UCUZ</span>
+                                <h4>Havelská Koruna</h4>
+                                <p class="desc">Tepsinizi alıp sıraya girdiğiniz, Çeklerin de yoğun gittiği esnaf lokantası tarzı yer.</p>
+                                <ul class="prices">
+                                    <li>🥩 Çek Gulaşı + Ekmek (Dumpling): ~150 CZK</li>
+                                    <li>🍲 Günün Çorbası: ~45 CZK</li>
+                                    <li>🍺 Draft Bira (0.5L): ~50 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>İpucu:</strong> Girişte verilen kağıdı kaybetmeyin, hesapta o kağıt okunuyor. Kaybederseniz ceza ödersiniz.</p>
+                            </div>
+
+                            <div class="card dining-card">
+                                <span class="badge mid">ORTA SEVİYE / POPÜLER</span>
+                                <h4>Lokal (Dlouhá Şubesi)</h4>
+                                <p class="desc">Prag'ın en taze ve kaliteli Pilsner birasını sunan, modern ama geleneksel pub.</p>
+                                <ul class="prices">
+                                    <li>🍺 Kozel / Pilsner Urquell (0.5L): ~65 CZK</li>
+                                    <li>🧀 Pane Peynir (Smažený Sýr): ~190 CZK</li>
+                                    <li>🥩 Soslu Sığır Eti (Svíčková): ~260 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>İpucu:</strong> Akşamları çok kalabalık olur. Ayakta barda bira içmek de çok keyiflidir.</p>
+                            </div>
+
+                            <div class="card dining-card">
+                                <span class="badge gourmet">ET VE KASAP / BÖLGESEL</span>
+                                <h4>Kantýna</h4>
+                                <p class="desc">Eski bir banka binasında, kaliteli etleri tarttırarak yediğiniz hipster kasap/kantin.</p>
+                                <ul class="prices">
+                                    <li>🍔 Pastrami Sandviç: ~220 CZK</li>
+                                    <li>🥩 Izgara Dana Biftek (100g): ~110 CZK</li>
+                                    <li>🥔 Fırında Soslu Patates: ~70 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>İpucu:</strong> Oturma alanı kalabalık ise ayakta duran masalarda daha hızlı servis alabilirsiniz.</p>
+                            </div>
+
+                            <div class="card dining-card">
+                                <span class="badge budget">ŞARKÜTERİ / KAHVALTI</span>
+                                <h4>Libeřské Lahůdky</h4>
+                                <p class="desc">Çeklerin meşhur açık sandviçlerini (Chlebíčky) yapan yerel dükkan zinciri.</p>
+                                <ul class="prices">
+                                    <li>🥪 Chlebíčky (Açık Sandviç - Adet): ~28 - 45 CZK</li>
+                                    <li>🥐 Hamur İşleri / Çörekler: ~25 - 35 CZK</li>
+                                    <li>☕ Filtre Kahve / Çay: ~40 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>İpucu:</strong> Sabah kahvaltısını burada 2-3 sandviçle çok ucuza halledebilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dining-city-block">
+                        <h3>📍 Český Krumlov'un F/P Lezzet Noktaları</h3>
+                        <div class="dining-grid">
+                            <div class="card dining-card">
+                                <span class="badge budget">YEREL PUB / UCUZ</span>
+                                <h4>Hospoda Na Louži</h4>
+                                <p class="desc">Kasabanın merkezinde, tamamen ahşap kaplama, 1930'lardan kalma nostaljik Çek birahanesi.</p>
+                                <ul class="prices">
+                                    <li>🥩 Domuz/Tavuk Şinitzel (Dev Porsiyon): ~185 CZK</li>
+                                    <li>🍺 Yerel Eggenberg Bira (0.5L): ~48 CZK</li>
+                                    <li>🍲 Lahana Çorbası: ~55 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>İpucu:</strong> Kredi kartı bazen geçmeyebilir, yanınızda CZK nakit bulundurun.</p>
+                            </div>
+
+                            <div class="card dining-card">
+                                <span class="badge gourmet">ORTAÇAĞ TAVERNA / DENEYİM</span>
+                                <h4>Krčma Šatlavské</h4>
+                                <p class="desc">Açık odun ateşinde devasa etlerin piştiği, zindan atmosferli ikonik mekan.</p>
+                                <ul class="prices">
+                                    <li>🔥 Karışık Et Tabağı (2 Kişilik Dev): ~550 CZK</li>
+                                    <li>🥔 Sarımsaklı Ekmek / Patates: ~60 CZK</li>
+                                    <li>🍷 Koyu Çek Birası (Karanlık): ~60 CZK</li>
+                                </ul>
+                                <p class="tip">💡 <strong>ÖNEMLİ:</strong> Gezinizden 2-3 hafta önce web sitelerinden rezervasyon yaptırmalısınız.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCAMS SECTION -->
+            <section id="scams" class="content-section">
+                <div class="section-header">
+                    <h2>⚠️ Prag'da Dikkat Edilmesi Gerekenler & Tuzaklar</h2>
+                    <p>Honest Guide (Janek Rubeš) ve Türk vloggerların ifşa ettiği, paranızı koruyacak altın kurallar.</p>
+                </div>
+
+                <div class="scams-grid">
+                    <div class="card scam-card warning">
+                        <h3>🔴 1. Sokakta Para Bozdurma Dolandırıcılığı</h3>
+                        <p>Sokakta yanınıza gelip "Ben Euro vereyim, sen bana Koruna ver" veya "Daha iyi kurdan bozayım" diyen kişilerden kesinlikle uzak durun. Size geçerliliğini yitirmiş eski Belarus Rublesi veya geçersiz kağıt paralar verirler. Paranızı sıfırlarsınız!</p>
+                    </div>
+
+                    <div class="card scam-card warning">
+                        <h3>🔴 2. Euronet ve Mavi Renkli Bağımsız ATM'ler</h3>
+                        <p>Sokaklarda sıkça göreceğiniz mavi-sarı renkli Euronet ATM'lerinden kartınızla para çekmeyin. Çok yüksek işlem ücreti alır ve kur çevrimini fahiş oranlardan yapar. 
+                        <strong>Çözüm:</strong> Sadece resmi bankaların (Komerční banka, Česká spořitelna, CSOB, Raiffeisenbank) bina içindeki veya duvarındaki ATM'leri kullanın.</p>
+                    </div>
+
+                    <div class="card scam-card warning">
+                        <h3>🔴 3. "0% Commission" Döviz Büroları</h3>
+                        <p>Turistik caddelerdeki döviz bürolarının üstünde "Komisyonsuz" yazar fakat tabeladaki kur piyasanın %30 altındadır. 
+                        <strong>Çözüm:</strong> Para bozmadan önce "Elimdeki 100 Euro için tam olarak net kaç CZK alacağım?" diye sorun ve hesap makinesinde göstermesini isteyin. Kandırılırsanız yasaya göre <strong>3 saat içinde makbuzla işlemi iptal etme hakkınız var!</strong> En güvenilir döviz bürosu: <strong>eXchange (Kaprova caddesi)</strong>.</p>
+                    </div>
+
+                    <div class="card scam-card caution">
+                        <h3>🟡 4. POS Cihazlarında "DCC" Tuzağı</h3>
+                        <p>Market, restoran veya otelde kartla ödeme yaparken POS cihazı size "TRY/EUR olarak mı yoksa CZK olarak mı ödemek istersiniz?" diye sorar. <strong>Her zaman CZK (Yerel Para Birimi) seçin</strong>. Diğer seçeneği seçerseniz aradaki çevrim farkı banka tarafından çok yüksek yansıtılır.</p>
+                    </div>
+
+                    <div class="card scam-card caution">
+                        <h3>🟡 5. Toplu Taşıma Bilet Damgalama</h3>
+                        <p>Metroların girişinde, tramvayların içinde sarı renkli küçük kutular bulunur. Aldığınız kağıt biletleri bu kutulara sokarak mutlaka damgalamalısınız (üzerine tarih ve saat basılır). Sivil denetçiler her an kontrol edebilir; damgalanmamış bilet geçersiz sayılır ve kişi başı yaklaşık 1500 CZK cezası vardır.</p>
+                    </div>
+
+                    <div class="card scam-card info">
+                        <h3>🟢 6. Trdelník (Baca Tatlısı) Balonu</h3>
+                        <p>Her köşe başında "Geleneksel Çek Tatlısı" olarak satılan Trdelník, aslında son 15 yılda turistler için uydurulmuş Macar kökenli bir pazarlama ürünüdür. Yerli halk yemez. Kötü demiyoruz ama geleneksel diye fahiş fiyatlar ödemeyin (Sade olanı 80-100 CZK civarı olmalıdır).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GEMS SECTION -->
+            <section id="gems" class="content-section">
+                <div class="section-header">
+                    <h2>💎 Fazla Bilinmeyen Ama "Gem" (Hazine) Niteliğindeki Yerler</h2>
+                    <p>Turist kalabalığından kaçıp Prag'ın gerçek ruhunu hissedebileceğiniz gizli noktalar.</p>
+                </div>
+
+                <div class="gems-grid">
+                    <div class="card gem-card">
+                        <div class="gem-header">
+                            <span class="gem-badge">PRAG 1</span>
+                            <h3>Nový Svět (Yeni Dünya)</h3>
+                        </div>
+                        <p>Prag Kalesi'nen gölgesinde kalmış, 17. yüzyıldan kalma masalsı, sessiz ve sakin sokaklar. Buradaki küçük evlerde eskiden kale çalışanları ve fakir sanatçılar yaşardı. Şimdi ise Prag'ın en romantik ve sessiz yürüyüş rotası.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Novy+Svet+Prague" target="_blank" class="map-link">🗺️ Haritada Göster</a>
+                    </div>
+
+                    <div class="card gem-card">
+                        <div class="gem-header">
+                            <span class="gem-badge">PRAG 2</span>
+                            <h3>Vyšehrad Kalesi</h3>
+                        </div>
+                        <p>Prag Kalesi'ne alternatif, yerel halkın piknik yaptığı ve nehir manzarasını izlediği tarihi kale bölgesi. Turist kalabalığı çok azdır. İçindeki mezarlıkta ünlü Çek besteci Smetana gibi isimler yatar.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vysehrad+Prague" target="_blank" class="map-link">🗺️ Haritada Göster</a>
+                    </div>
+
+                    <div class="card gem-card">
+                        <div class="gem-header">
+                            <span class="gem-badge">PRAG 1</span>
+                            <h3>Fürstenberg Bahçesi (Fürstenberská Zahrada)</h3>
+                        </div>
+                        <p>Kalenin eteklerinde yer alan teraslı saray bahçelerinden biri. Çok ünlü olan Vrtba Bahçesi'ne göre çok daha sakin ve geniştir. Merdivenleri tırmandıkça Prag'ın kırmızı çatılı manzarası ayaklarınızın altına serilir.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Furstenberg+Garden+Prague" target="_blank" class="map-link">🗺️ Haritada Göster</a>
+                    </div>
+
+                    <div class="card gem-card">
+                        <div class="gem-header">
+                            <span class="gem-badge">PRAG 9 (OTEL YANI)</span>
+                            <h3>Clarion Otel Çevresi / Vysočany Parkları</h3>
+                        </div>
+                        <p>Kaldığınız otelin yakınlarındaki Vysočany bölgesi endüstriyel geçmişten yeşil parklara dönüştürülmüştür. Rokytka deresi boyunca yürüyüş yolları ve yerel bira içebileceğiniz küçük barlar turist gürültüsünden uzaklaşmak için harikadır.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SHOPPING SECTION -->
+            <section id="shopping" class="content-section">
+                <div class="section-header">
+                    <h2>🛍️ Kazıklanmadan Alışveriş Nasıl Yapılır?</h2>
+                    <p>Turist tuzaklarından uzak durarak en ucuz ve en orijinal Çek hediyeliklerini alma rehberi.</p>
+                </div>
+
+                <div class="shopping-grid">
+                    <div class="card shopping-card">
+                        <h3>🛒 Hediyelik Yiyecek/İçecek: Süpermarketler (Billa / Albert)</h3>
+                        <p>Eski Şehir'deki hediyelikçilerde 150 CZK olan Çek çikolatası <strong>Studentská</strong>, Billa markette sadece 40-50 CZK'dır. Yerel biralar (Pilsner, Kozel), Becherovka likörü ve Çek bisküvilerini AVM'lerdeki Billa veya Albert marketlerinden alın.</p>
+                    </div>
+
+                    <div class="card shopping-card">
+                        <h3>🌸 Doğal Kozmetik: Manufaktura</h3>
+                        <p>Çekya'nın yerel markası. Bira şampuanı, şarap özlü el kremleri ve doğal sabunları meşhurdur. Şehir genelinde resmi mağazaları vardır, fiyatlar sabittir ve kazıklanma ihtimaliniz yoktur.</p>
+                    </div>
+
+                    <div class="card shopping-card">
+                        <h3>🧸 Ahşap Oyuncaklar: Hugo Chodí Bos</h3>
+                        <p>Sokaklardaki kalitesiz Çin malı hediyelikler yerine, tamamen Çekya'da üretilmiş el yapımı ahşap oyuncaklar ve kuklalar satan harika bir butik mağaza.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hugo+chodi+bos+Prague" target="_blank" class="map-link">🗺️ Konumu Göster</a>
+                    </div>
+
+                    <div class="card shopping-card avoid">
+                        <h3>❌ ASLA SATIN ALMAYIN</h3>
+                        <ul>
+                            <li><strong>Karlova Sokağı:</strong> Köprüye çıkan bu sokaktaki hiçbir dükkandan magnet dahi almayın; fiyatlar normalin 3 katıdır.</li>
+                            <li><strong>Bulk Candy (Şekerci):</strong> Fahiş fiyatlı neon şeker dükkanlarından uzak durun, tartıda şok edici fiyatlar çıkar.</li>
+                            <li><strong>Matruşka Bebekler:</strong> Rus kökenlidir, Çek kültürüyle alakası yoktur.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CURRENCY SECTION -->
+            <section id="currency" class="content-section">
+                <div class="section-header">
+                    <h2>💰 Canlı Döviz Çevirici</h2>
+                    <p>Güncel kurlarla (veya offline modda kayıtlı son kurlarla) hızlı hesaplamalar yapın.</p>
+                </div>
+
+                <div class="currency-card card">
+                    <div class="currency-status" id="currencyStatus">
+                        <span class="status-dot green"></span> Canlı Kurlar Aktif
+                    </div>
+
+                    <div class="calculator-grid">
+                        <div class="input-group">
+                            <label for="inputCzk">🇨🇿 Çek Korunası (CZK)</label>
+                            <input type="number" id="inputCzk" placeholder="Miktar girin..." value="100">
+                        </div>
+
+                        <div class="converter-arrows">🔄</div>
+
+                        <div class="input-group">
+                            <label for="inputTry">🇹🇷 Türk Lirası (TRY)</label>
+                            <input type="number" id="inputTry" placeholder="Hesaplanıyor...">
+                        </div>
+                    </div>
+
+                    <div class="extra-conversion">
+                        <p id="eurEquivalent">100 CZK = ... EUR</p>
+                    </div>
+
+                    <div class="quick-calculator">
+                        <h4>Hızlı Fiyat Karşılıkları</h4>
+                        <div class="quick-grid">
+                            <button class="quick-calc-btn" data-czk="50">🍺 Bira (50 CZK)</button>
+                            <button class="quick-calc-btn" data-czk="150">🍲 Kantin Yemek (150 CZK)</button>
+                            <button class="quick-calc-btn" data-czk="250">🥩 Restoran Yemek (250 CZK)</button>
+                            <button class="quick-calc-btn" data-czk="40">🚇 Ulaşım Bileti (40 CZK)</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CHECKLIST SECTION -->
+            <section id="checklist" class="content-section">
+                <div class="section-header">
+                    <h2>✅ Hazırlık & Paketleme Listesi</h2>
+                    <p>Seyahate çıkmadan önce eksiklerinizi kontrol edin. İşaretledikleriniz tarayıcınıza kaydedilir.</p>
+                </div>
+
+                <div class="checklist-grid">
+                    <div class="card checklist-card">
+                        <h3>📂 Resmi Belgeler & Ulaşım</h3>
+                        <ul class="todo-list" id="docsList">
+                            <!-- JS ile doldurulacak -->
+                        </ul>
+                    </div>
+
+                    <div class="card checklist-card">
+                        <h3>🎒 Kişisel Eşyalar & Giyim</h3>
+                        <ul class="todo-list" id="clothingList">
+                            <!-- JS ile doldurulacak -->
+                        </ul>
+                    </div>
+
+                    <div class="card checklist-card">
+                        <h3>📱 Teknoloji & Diğer</h3>
+                        <ul class="todo-list" id="techList">
+                            <!-- JS ile doldurulacak -->
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EMERGENCY SECTION -->
+            <section id="emergency" class="content-section">
+                <div class="section-header">
+                    <h2>🆘 Acil Durumlar & İletişim</h2>
+                    <p>İhtiyaç halinde arayabileceğiniz resmi telefonlar ve T.C. Prag Büyükelçiliği iletişim bilgileri.</p>
+                </div>
+
+                <div class="emergency-grid">
+                    <div class="card emergency-card numbers">
+                        <h3>📞 Çekya Genel Acil Hatları (Ücretsiz - 7/24)</h3>
+                        <div class="emergency-list">
+                            <a href="tel:112" class="emergency-item primary">
+                                <span class="num">112</span>
+                                <span class="name">Avrupa Genel Acil (Çok Dilli)</span>
+                            </a>
+                            <a href="tel:155" class="emergency-item">
+                                <span class="num">155</span>
+                                <span class="name">Ambulans / Sağlık</span>
+                            </a>
+                            <a href="tel:158" class="emergency-item">
+                                <span class="num">158</span>
+                                <span class="name">Polis</span>
+                            </a>
+                            <a href="tel:150" class="emergency-item">
+                                <span class="num">150</span>
+                                <span class="name">İtfaiye</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card emergency-card embassy">
+                        <h3>🇹🇷 T.C. Prag Büyükelçiliği</h3>
+                        <div class="embassy-info">
+                            <p><strong>Adres:</strong> Sibiřské náměstí 730/1, 160 00 Praha 6 - Bubeneč</p>
+                            <p><strong>Telefon:</strong> <a href="tel:+420224311402">+420 224 311 402</a></p>
+                            <p><strong>Acil Nöbetçi Telefonu (7/24):</strong> <a href="tel:+420777929971">+420 777 929 971</a></p>
+                            <p><strong>E-posta:</strong> consulate.prague@mfa.gov.tr</p>
+                            <p class="warning-text">⚠️ <strong>Önemli:</strong> Pasaport kaybı, gözaltı gibi acil durumlarda 7/24 acil nöbetçi hattını arayabilirsiniz.</p>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Turkish+Embassy+Prague" target="_blank" class="map-link">🗺️ Büyükelçilik Harita Konumu</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JS Link -->
+    <script src="app.js"></script>
+</body>
+</html>
